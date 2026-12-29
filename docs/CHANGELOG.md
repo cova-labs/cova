@@ -2,6 +2,10 @@
 
 # COVA project history
 
+## December 29, 2026 · Further progress in prototype testing
+
+Two more sets of COVA prototype tests were completed, with 173 out of 173 and 28 out of 28 checks passed. The tests were conducted in a laboratory using fictional data, with some components replaced by test programs and no real customers involved. These results do not show how COVA will perform in everyday work.
+
 ## December 29, 2026 · Another round of prototype testing
 
 All 67 of 67 checks passed in the latest round of COVA prototype testing, and all 49 deliberately introduced faults were detected. The tests were conducted in a laboratory environment using fictional data and test programs instead of AI models. These results do not tell us how real AI models will perform.

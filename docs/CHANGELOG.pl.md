@@ -4,6 +4,10 @@
 
 # Historia prac nad COVA
 
+## 29 grudnia 2026 · Dalsze testy prototypu
+
+Zakończyliśmy dwa kolejne zestawy testów prototypu COVA, w których zaliczono 173 ze 173 oraz 28 z 28 sprawdzeń. Testy przeprowadzono w warunkach laboratoryjnych, na fikcyjnych danych, bez udziału prawdziwych klientów, a część elementów zastąpiono programami testowymi. Wyniki nie mówią jeszcze, jak COVA sprawdzi się w codziennej pracy.
+
 ## 29 grudnia 2026 · Kolejna seria testów prototypu
 
 W kolejnej serii testów prototypu COVA zaliczyliśmy wszystkie 67 sprawdzeń i wykryliśmy wszystkie 49 celowo wprowadzonych błędów. Testy przeprowadziliśmy w warunkach laboratoryjnych, na fikcyjnych danych, wykorzystując programy testowe zamiast modeli AI. Wyniki nie pozwalają jeszcze ocenić, jak poradzą sobie rzeczywiste modele AI.

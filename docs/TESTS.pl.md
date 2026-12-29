@@ -4,6 +4,13 @@
 
 # Wyniki i granice prób COVA
 
+## 29 grudnia 2026 · Dwa zakończone zestawy testów
+
+- **173/173 sprawdzeń zaliczonych.**
+- **28/28 sprawdzeń zaliczonych.**
+
+Oba zestawy testów przeprowadzono w laboratorium, na fikcyjnych danych, z wykorzystaniem programów testowych zastępujących część elementów i bez udziału prawdziwych klientów, dlatego wyniki nie pozwalają jeszcze ocenić, jak COVA sprawdzi się w codziennej pracy.
+
 ## 29 grudnia 2026 · Wyniki testów prototypu
 
 - **67/67 zaliczonych sprawdzeń.** Wszystkie sprawdzenia w tej serii testów zakończyły się pomyślnie.

@@ -4,6 +4,13 @@
 
 [Full guide](../README.md) · [Discussion](https://github.com/cova-labs/cova/discussions)
 
+## December 29, 2026 · Two completed test sets
+
+- **173/173 checks passed.**
+- **28/28 checks passed.**
+
+Both test sets were run in a laboratory using fictional data, with some components replaced by test programs and no real customers involved, so the results do not establish how COVA will perform in everyday work.
+
 ## December 29, 2026 · Prototype test results
 
 - **67/67 checks passed.** Every check in this round of testing passed.
