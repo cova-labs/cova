@@ -4,6 +4,15 @@
 
 [Full guide](../README.md) · [Discussion](https://github.com/cova-labs/cova/discussions)
 
+## December 30, 2026 · Updated test results
+
+- **85/85 checks passed**
+- **64/64 deliberately introduced errors detected**
+
+These figures replace the previous results of 67/67 checks passed and 49/49 errors detected and should not be added to them.
+
+The tests were conducted in a laboratory using fictional data and test programs instead of AI models; these results do not demonstrate that AI agents learn or perform better.
+
 ## December 29, 2026 · Two completed test sets
 
 - **173/173 checks passed.**

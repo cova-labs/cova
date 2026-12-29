@@ -2,6 +2,10 @@
 
 # COVA project history
 
+## December 30, 2026 · Extended laboratory tests
+
+We extended the December 29 test series from 67/67 checks passed and 49/49 deliberately introduced errors detected to 85/85 checks passed and 64/64 errors detected. The new results replace the previous figures and should not be added to them. All tests were conducted in a laboratory using fictional data and test programs instead of AI models. These results do not demonstrate that AI agents learn or perform better.
+
 ## December 29, 2026 · Further progress in prototype testing
 
 Two more sets of COVA prototype tests were completed, with 173 out of 173 and 28 out of 28 checks passed. The tests were conducted in a laboratory using fictional data, with some components replaced by test programs and no real customers involved. These results do not show how COVA will perform in everyday work.

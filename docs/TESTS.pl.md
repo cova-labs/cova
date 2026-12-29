@@ -4,6 +4,15 @@
 
 # Wyniki i granice prób COVA
 
+## 30 grudnia 2026 · Aktualizacja wyników testów
+
+- **85/85 zaliczonych sprawdzeń**
+- **64/64 wykrytych, celowo wprowadzonych błędów**
+
+Nowe wyniki zastępują poprzednie wyniki 67/67 zaliczonych sprawdzeń i 49/49 wykrytych błędów. Nie należy ich sumować.
+
+Testy przeprowadziliśmy w laboratorium na fikcyjnych danych, wykorzystując programy testowe zamiast modeli AI; wyniki te nie dowodzą, że agenci AI się uczą lub pracują lepiej.
+
 ## 29 grudnia 2026 · Dwa zakończone zestawy testów
 
 - **173/173 sprawdzeń zaliczonych.**
