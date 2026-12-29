@@ -4,6 +4,14 @@
 
 # Wyniki i granice prób COVA
 
+## 30 grudnia 2026 · Wyniki kolejnych prób laboratoryjnych
+
+- **18/18 nowych prób prototypu zaliczonych.**
+- **27/27 celowo wprowadzonych błędów wykrytych.**
+- **239/239 wcześniejszych testów ponownie zaliczonych.**
+
+Próby przeprowadziliśmy w laboratorium, na odizolowanej kopii COVA, z wykorzystaniem fikcyjnych danych i bez udziału prawdziwych modeli AI, dlatego wyniki nie pozwalają jeszcze ocenić, jak COVA sprawdzi się w codziennej pracy z prawdziwymi modelami AI.
+
 ## 30 grudnia 2026 · Aktualizacja wyników testów
 
 - **85/85 zaliczonych sprawdzeń**

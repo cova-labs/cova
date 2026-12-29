@@ -4,6 +4,14 @@
 
 [Full guide](../README.md) · [Discussion](https://github.com/cova-labs/cova/discussions)
 
+## December 30, 2026 · New laboratory test results
+
+- **18/18 new prototype tests passed.**
+- **27/27 deliberately introduced errors detected.**
+- **239/239 earlier tests passed again.**
+
+Testing was conducted in a laboratory using an isolated copy of COVA, fictional data and no real AI models, so these results do not establish how COVA will perform in everyday work with real AI models.
+
 ## December 30, 2026 · Updated test results
 
 - **85/85 checks passed**
