@@ -4,6 +4,10 @@
 
 # Historia prac nad COVA
 
+## 30 grudnia 2026 · Rozszerzenie zakresu testów
+
+Rozszerzyliśmy dotychczasowy zestaw prób COVA, uzyskując 23 z 23 zaliczonych prób i wykrywając wszystkie 36 celowo wprowadzonych błędów. Nowe wyniki zastępują wcześniejsze 18/18 i 27/27, a nie sumują się z nimi. Ponownie uruchomiliśmy również te same 239 wcześniejszych testów i wszystkie nadal przechodzą. Próby przeprowadziliśmy w laboratorium, na odizolowanej kopii, z wykorzystaniem fikcyjnych danych i bez udziału prawdziwych modeli AI, dlatego wyniki nie pokazują, jak COVA sprawdzi się w codziennej pracy z takimi modelami.
+
 ## 30 grudnia 2026 · Zakończenie 24-godzinnej próby prototypu
 
 Zakończyliśmy 24-godzinną próbę prototypu COVA, podczas której poprawnie zapisano wszystkie 286 zdarzeń testowych, nie tracąc żadnego z nich. W trakcie próby wystąpiło sześć przerw, w tym jedna zaplanowana, a po przerwach uzupełniono wszystkie zaległe zdarzenia. Próbę przeprowadziliśmy w warunkach laboratoryjnych na fikcyjnych danych. Wynik nie pozwala jeszcze ocenić, jak COVA sprawdzi się w codziennej pracy.

@@ -2,6 +2,10 @@
 
 # COVA project history
 
+## December 30, 2026 · Expanded test coverage
+
+We expanded the existing test series for COVA, with all 23 tests passing and all 36 deliberately introduced errors detected, replacing the previous results of 18/18 and 27/27 rather than adding to them. We also reran the same 239 earlier tests, and all 239 still pass. Testing took place in a laboratory using an isolated copy, fictional data and no real AI models. These results do not show how COVA will perform in everyday work with real AI models.
+
 ## December 30, 2026 · 24-hour prototype test completed
 
 We completed a 24-hour test of the COVA prototype, recording all 286 test events correctly without losing any. There were six interruptions, one of them planned, and all pending events were recorded after the interruptions. The test was conducted in a laboratory environment using fictional data. This result does not establish how COVA will perform in everyday use.

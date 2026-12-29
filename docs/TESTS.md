@@ -4,6 +4,16 @@
 
 [Full guide](../README.md) · [Discussion](https://github.com/cova-labs/cova/discussions)
 
+## December 30, 2026 · Test coverage and results
+
+- **23/23 tests passed** in the expanded test series.
+- **36/36 deliberately introduced errors detected.**
+- **239/239 earlier tests passed** when rerun.
+
+The first two results replace the previous figures of 18/18 and 27/27 and must not be added to them.
+
+All testing took place in a laboratory using an isolated copy, fictional data and no real AI models, so these results do not show how COVA will perform in everyday work with real AI models.
+
 ## December 30, 2026 · 24-hour test results
 
 - **286/286 test events recorded correctly**, with zero events lost.

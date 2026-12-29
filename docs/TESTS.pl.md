@@ -4,6 +4,16 @@
 
 # Wyniki i granice prób COVA
 
+## 30 grudnia 2026 · Zakres i wyniki testów
+
+- **23/23 zaliczonych prób** w rozszerzonym zestawie.
+- **36/36 wykrytych celowo wprowadzonych błędów.**
+- **239/239 zaliczonych wcześniejszych testów** po ich ponownym uruchomieniu.
+
+Pierwsze dwa wyniki zastępują wcześniejsze 18/18 i 27/27 i nie należy ich sumować.
+
+Wszystkie testy przeprowadziliśmy w laboratorium, na odizolowanej kopii, z wykorzystaniem fikcyjnych danych i bez udziału prawdziwych modeli AI, dlatego wyniki nie pokazują, jak COVA sprawdzi się w codziennej pracy z prawdziwymi modelami AI.
+
 ## 30 grudnia 2026 · Wyniki 24-godzinnej próby
 
 - **286/286 zdarzeń testowych zapisano poprawnie**, nie tracąc żadnego z nich.
