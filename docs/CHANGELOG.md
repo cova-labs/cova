@@ -2,6 +2,10 @@
 
 # COVA project history
 
+## December 30, 2026 · 24-hour prototype test completed
+
+We completed a 24-hour test of the COVA prototype, recording all 286 test events correctly without losing any. There were six interruptions, one of them planned, and all pending events were recorded after the interruptions. The test was conducted in a laboratory environment using fictional data. This result does not establish how COVA will perform in everyday use.
+
 ## December 30, 2026 · Further expansion of the test series
 
 We expanded the same test series again, bringing the result from 85/85 to 98/98 passed checks. The new result replaces the previous one; the two counts are not cumulative. This update covers only passed checks, not the detection of deliberately introduced errors. The tests were conducted in a laboratory using fictional data and test programs instead of AI models, and the result does not demonstrate that AI agents learn or perform better.

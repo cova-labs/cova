@@ -4,6 +4,13 @@
 
 [Full guide](../README.md) · [Discussion](https://github.com/cova-labs/cova/discussions)
 
+## December 30, 2026 · 24-hour test results
+
+- **286/286 test events recorded correctly**, with zero events lost.
+- Six interruptions occurred, including one planned interruption. All pending events were recorded after the interruptions.
+
+The test was conducted in a laboratory environment using fictional data, and its result does not establish how COVA will perform in everyday use.
+
 ## December 30, 2026 · Test series expansion to 98 checks
 
 - **98/98 checks passed** in the expanded series. This update covers only passed checks, not the detection of deliberately introduced errors.

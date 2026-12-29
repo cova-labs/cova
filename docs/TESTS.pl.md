@@ -4,6 +4,13 @@
 
 # Wyniki i granice prób COVA
 
+## 30 grudnia 2026 · Wyniki 24-godzinnej próby
+
+- **286/286 zdarzeń testowych zapisano poprawnie**, nie tracąc żadnego z nich.
+- Wystąpiło sześć przerw, w tym jedna zaplanowana. Po przerwach uzupełniono wszystkie zaległe zdarzenia.
+
+Próbę przeprowadzono w warunkach laboratoryjnych na fikcyjnych danych, a jej wynik nie pozwala jeszcze ocenić, jak COVA sprawdzi się w codziennej pracy.
+
 ## 30 grudnia 2026 · Rozszerzenie serii do 98 sprawdzeń
 
 - **98/98 zaliczonych sprawdzeń** w rozszerzonej serii testów. Aktualizacja dotyczy wyłącznie liczby zaliczonych sprawdzeń i nie obejmuje wykrywania celowo wprowadzonych błędów.
