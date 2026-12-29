@@ -4,6 +4,10 @@
 
 # Historia prac nad COVA
 
+## 30 grudnia 2026 · Kolejne rozszerzenie serii testów
+
+Ponownie rozszerzyliśmy tę samą serię testów, uzyskując 98 na 98 zaliczonych sprawdzeń zamiast wcześniejszych 85 na 85. Nowy wynik zastępuje poprzedni, a obu wyników nie należy sumować. Aktualizacja dotyczy wyłącznie liczby zaliczonych sprawdzeń i nie obejmuje wykrywania celowo wprowadzonych błędów. Testy przeprowadziliśmy w warunkach laboratoryjnych, na fikcyjnych danych, z użyciem programów testowych zamiast modeli AI, dlatego wynik nie dowodzi, że agenci AI się uczą lub pracują lepiej.
+
 ## 30 grudnia 2026 · Kolejna seria prób laboratoryjnych
 
 Wszystkie 18 nowych prób prototypu zakończyło się pomyślnie, a wszystkie 27 celowo wprowadzonych błędów zostało wykrytych. Powtórzyliśmy również 239 wcześniejszych testów i wszystkie ponownie zakończyły się pomyślnie. Próby przeprowadziliśmy w laboratorium, na odizolowanej kopii COVA, z wykorzystaniem fikcyjnych danych, bez udziału prawdziwych modeli AI. Wyniki nie mówią jeszcze, jak COVA sprawdzi się w codziennej pracy z prawdziwymi modelami AI.

@@ -4,6 +4,14 @@
 
 # Wyniki i granice prób COVA
 
+## 30 grudnia 2026 · Rozszerzenie serii do 98 sprawdzeń
+
+- **98/98 zaliczonych sprawdzeń** w rozszerzonej serii testów. Aktualizacja dotyczy wyłącznie liczby zaliczonych sprawdzeń i nie obejmuje wykrywania celowo wprowadzonych błędów.
+
+Wynik zastępuje wcześniejsze 85/85 z tej samej serii i nie należy sumować obu wyników.
+
+Testy przeprowadzono w warunkach laboratoryjnych, na fikcyjnych danych, z użyciem programów testowych zamiast modeli AI, dlatego wynik nie dowodzi, że agenci AI się uczą lub pracują lepiej.
+
 ## 30 grudnia 2026 · Wyniki kolejnych prób laboratoryjnych
 
 - **18/18 nowych prób prototypu zaliczonych.**

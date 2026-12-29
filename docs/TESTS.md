@@ -4,6 +4,14 @@
 
 [Full guide](../README.md) · [Discussion](https://github.com/cova-labs/cova/discussions)
 
+## December 30, 2026 · Test series expansion to 98 checks
+
+- **98/98 checks passed** in the expanded series. This update covers only passed checks, not the detection of deliberately introduced errors.
+
+This result replaces the previous 85/85 result from the same series; the counts are not cumulative.
+
+The tests used fictional data and test programs instead of AI models in a laboratory environment, so the result does not demonstrate that AI agents learn or perform better.
+
 ## December 30, 2026 · New laboratory test results
 
 - **18/18 new prototype tests passed.**
