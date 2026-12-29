@@ -2,6 +2,10 @@
 
 # COVA project history
 
+## December 29, 2026 · Another round of prototype testing
+
+All 67 of 67 checks passed in the latest round of COVA prototype testing, and all 49 deliberately introduced faults were detected. The tests were conducted in a laboratory environment using fictional data and test programs instead of AI models. These results do not tell us how real AI models will perform.
+
 ## December 29, 2026 · All parts ran together for the first time
 
 After testing all 8 parts of COVA separately earlier today, we tested them together in a 16-step scenario.

@@ -4,6 +4,13 @@
 
 [Full guide](../README.md) · [Discussion](https://github.com/cova-labs/cova/discussions)
 
+## December 29, 2026 · Prototype test results
+
+- **67/67 checks passed.** Every check in this round of testing passed.
+- **49/49 faults detected.** The tests detected every deliberately introduced fault.
+
+The tests used fictional data and test programs instead of AI models in a laboratory environment, so these results do not tell us how real AI models will perform.
+
 ## One scenario, all 8 parts
 
 - **8 parts, 16 steps:** earlier that day, we tested each part separately. We then tested all 8 together, in two parts.

@@ -4,6 +4,13 @@
 
 # Wyniki i granice prób COVA
 
+## 29 grudnia 2026 · Wyniki testów prototypu
+
+- **67/67 zaliczonych sprawdzeń.** Wszystkie sprawdzenia w tej serii testów zakończyły się pomyślnie.
+- **49/49 wykrytych błędów.** Testy wykryły wszystkie celowo wprowadzone błędy.
+
+Testy przeprowadziliśmy w warunkach laboratoryjnych, na fikcyjnych danych i z użyciem programów testowych zamiast modeli AI, dlatego wyniki nie pozwalają jeszcze ocenić, jak poradzą sobie rzeczywiste modele AI.
+
 ## Jeden scenariusz, wszystkie 8 części
 
 - **8 części, 16 kroków:** wcześniej tego dnia testowaliśmy każdą część osobno. Następnie sprawdziliśmy wszystkie 8 razem, w dwóch częściach.
