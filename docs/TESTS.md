@@ -4,6 +4,16 @@
 
 [Full guide](../README.md) · [Discussion](https://github.com/cova-labs/cova/discussions)
 
+## December 30, 2026 · Completed checks and error detection
+
+- **336/336 checks** passed.
+- **9/9 deliberately introduced errors** detected.
+- **5/5 checks** passed in a separate final test.
+
+These figures should not be added to previously reported results.
+
+The tests used fictional data and a test program in place of an actual AI model. A separate 24-hour observation is still underway, and its outcome is not yet known.
+
 ## December 30, 2026 · Laboratory testing figures
 
 - **213/213 checks passed.**

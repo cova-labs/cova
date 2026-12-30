@@ -4,6 +4,10 @@
 
 # Historia prac nad COVA
 
+## 30 grudnia 2026 · Zakończenie kolejnej serii testów
+
+Zakończyliśmy kolejny zestaw testów, zaliczając wszystkie 336 sprawdzeń i wykrywając wszystkie 9 celowo wprowadzonych błędów. W osobnej próbie końcowej zaliczono również wszystkie 5 sprawdzeń. W testach wykorzystano fikcyjne dane, a zamiast rzeczywistego modelu AI działał program testowy. Osobna dobowa obserwacja nadal trwa i nie znamy jeszcze jej wyniku. Podanych liczb nie należy sumować z wcześniejszymi wynikami.
+
 ## 30 grudnia 2026 · Zakończenie odrębnej serii testów
 
 30 grudnia 2026 roku zakończyliśmy kolejny etap testów laboratoryjnych. Zaliczono wszystkie 213 sprawdzeń i wykryto wszystkie 49 celowo wprowadzonych błędów. Testy przeprowadzono na jednym komputerze, na fikcyjnych danych, a tej wersji nie wdrożono na serwerze. Są to odrębne wyniki, które nie zastępują wcześniejszych. Zbieżność z wynikiem 49/49 z 29 grudnia jest przypadkowa, ponieważ dotyczył on innego zestawu testów.

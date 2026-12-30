@@ -4,6 +4,16 @@
 
 # Wyniki i granice prób COVA
 
+## 30 grudnia 2026 · Wyniki sprawdzeń i wykrywania błędów
+
+- **336/336 sprawdzeń** zaliczonych.
+- **9/9 celowo wprowadzonych błędów** wykrytych.
+- **5/5 sprawdzeń** zaliczonych w osobnej próbie końcowej.
+
+Podanych liczb nie należy sumować z wcześniejszymi wynikami.
+
+W testach wykorzystano fikcyjne dane, a zamiast rzeczywistego modelu AI działał program testowy. Osobna dobowa obserwacja nadal trwa i nie znamy jeszcze jej wyniku.
+
 ## 30 grudnia 2026 · Testy laboratoryjne w liczbach
 
 - **213/213 sprawdzeń zakończonych pozytywnie.**
