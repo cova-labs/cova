@@ -4,6 +4,14 @@
 
 [Full guide](../README.md) · [Discussion](https://github.com/cova-labs/cova/discussions)
 
+## December 31, 2026 · Final results of a laboratory test set
+
+- **121/121** checks passed in a new, separate test set.
+- **61/61** deliberately introduced errors detected.
+- **239/239** earlier tests still pass after being rerun. This is a repeat, not an additional result.
+
+These are the final results after corrections made during testing. The figures are reported separately and are not added together or combined with earlier results. Testing was limited to one computer, fictional data and test programs rather than actual AI models. This version has not yet been deployed or evaluated in practice. The results do not demonstrate improved AI agent performance or establish how COVA will work in everyday use.
+
 ## December 31, 2026 · Project records and test results
 
 - Snapshot date: December 31, 2026.

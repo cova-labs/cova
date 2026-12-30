@@ -4,6 +4,14 @@
 
 # Wyniki i granice prób COVA
 
+## 31 grudnia 2026 · Końcowe wyniki zestawu testów laboratoryjnych
+
+- **121/121** zaliczonych sprawdzeń w nowym, osobnym zestawie testów.
+- **61/61** wykrytych celowo wprowadzonych błędów.
+- **239/239** wcześniejszych testów nadal przechodzi po ponownym uruchomieniu. Jest to powtórka, a nie dodatkowy wynik.
+
+Są to wyniki końcowe, uzyskane po poprawkach wprowadzonych w trakcie prac. Liczby podano osobno, bez sumowania ich ze sobą ani z wcześniejszymi wynikami. Testy ograniczały się do jednego komputera, fikcyjnych danych i programów testowych zamiast rzeczywistych modeli AI. Tej wersji jeszcze nie wdrożono ani nie sprawdzono w praktyce. Wyniki nie dowodzą poprawy pracy agentów AI ani nie określają, jak COVA sprawdzi się w codziennym użytkowaniu.
+
 ## 31 grudnia 2026 · Stan wpisów i wyniki testów
 
 - Data odczytu: 31 grudnia 2026.

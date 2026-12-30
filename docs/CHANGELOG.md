@@ -2,6 +2,12 @@
 
 # COVA project history
 
+## December 31, 2026 · Completion of a laboratory test set
+
+A new, separate set of laboratory tests was completed. Following the corrections made during testing, 121/121 checks passed and 61/61 deliberately introduced errors were detected. The same 239 earlier tests were also rerun and still pass (239/239). This rerun does not count as a new result.
+
+Testing was limited to one computer, fictional data and test programs rather than actual AI models. This version has not yet been deployed, and its practical evaluation is still ahead. The results do not establish whether COVA improves AI agent performance or how it will work in everyday use.
+
 ## December 31, 2026 · Use in project work
 
 The COVA prototype was used in real work on one project. In the December 31 snapshot, 79 distinct entries were recorded, including 46 project items and 17 lessons captured during the work. These numbers reflect the state at the time of the snapshot and change as work continues.
