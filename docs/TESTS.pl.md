@@ -4,6 +4,16 @@
 
 # Wyniki i granice prób COVA
 
+## 31 grudnia 2026 · Wyniki i zakres demonstracji
+
+- **10/10** prób zaliczonych.
+- **67/67** wpisów zapisanych i odczytanych zgodnie z oryginałem.
+- **46/46** sprawdzeń zaliczonych.
+- **25/25** celowo wprowadzonych błędów wykrytych.
+- Cztery kontrole (na początku oraz po 5, 15 i 60 minutach) nie wykazały problemów.
+
+To wyniki końcowe, po poprawkach wprowadzonych w trakcie prac. Stanowią osobny zestaw i nie należy ich sumować ze sobą ani z wcześniejszymi wynikami. Zakres obejmował jeden projekt i jedną sesję pracy. To jeszcze nie codzienne użycie przez wielu agentów ani dowód na to, że agenci AI pracują lepiej.
+
 ## 30 grudnia 2026 · Wyniki i ich ograniczenia
 
 - Pierwszy zestaw: **26/26** sprawdzeń zaliczonych.

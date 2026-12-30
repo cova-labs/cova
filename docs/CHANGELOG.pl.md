@@ -4,6 +4,12 @@
 
 # Historia prac nad COVA
 
+## 31 grudnia 2026 · Pierwsza demonstracja w praktyce
+
+COVA, prototyp pamięci projektu dla agentów AI, po raz pierwszy zaprezentowano podczas rzeczywistej pracy nad projektem. Zaliczone zostały wszystkie próby (10/10), poprawnie zapisano i odczytano wszystkie wpisy (67/67), zaliczono wszystkie sprawdzenia (46/46) i wykryto wszystkie celowo wprowadzone błędy (25/25). Cztery kontrole w ciągu pierwszej godziny nie wykazały problemów.
+
+To wyniki końcowe, uzyskane po poprawkach wprowadzonych w trakcie prac. Stanowią osobny zestaw i nie należy ich sumować ze sobą ani z wcześniejszymi wynikami. Demonstracja objęła jeden projekt i jedną sesję pracy. Nie oznacza jeszcze codziennego użycia przez wielu agentów ani nie dowodzi, że agenci AI pracują lepiej.
+
 ## 30 grudnia 2026 · Sprawdzenia i obserwacja
 
 Zaliczono dwa zestawy sprawdzeń: 26/26 i 81/81. Na nowej wersji powtórzono próbę końcową, uzyskując wynik 5/5 z programem testowym zamiast modelu AI. Wynik tej powtórki nie jest dodatkowym wynikiem do zliczenia. Wszystkie wyniki podajemy osobno, bez sumowania ich ze sobą ani z wcześniejszymi.

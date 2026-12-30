@@ -4,6 +4,16 @@
 
 [Full guide](../README.md) · [Discussion](https://github.com/cova-labs/cova/discussions)
 
+## December 31, 2026 · Demonstration results
+
+- **10/10** trials passed.
+- **67/67** entries recorded and retrieved as originally written.
+- **46/46** checks passed.
+- **25/25** deliberately introduced errors detected.
+- Four checks (at the start and after 5, 15 and 60 minutes) found no issues.
+
+These are final results after corrections made during the work. They form a separate set and should not be added together or combined with earlier results. The scope was limited to one project and one work session. These results do not establish daily use by multiple agents or demonstrate improved AI agent performance.
+
 ## December 30, 2026 · Recorded results and limits
 
 - First set: **26/26** checks passed.

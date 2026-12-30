@@ -2,6 +2,12 @@
 
 # COVA project history
 
+## December 31, 2026 · First project demonstration
+
+COVA, a project memory prototype for AI agents, was demonstrated in real project work for the first time. All 10/10 trials passed. All 67/67 entries were recorded and retrieved as originally written, 46/46 checks passed, and 25/25 deliberately introduced errors were detected. Four checks during the first hour found no issues.
+
+These are the final results after corrections made during the work. They form a separate set and should not be added together or combined with earlier results. The demonstration covered one project and one work session. It does not establish daily use by multiple agents or improved AI agent performance.
+
 ## December 30, 2026 · Checks and observation
 
 Two sets of checks passed: 26/26 and 81/81. The final test was repeated on the new version, with 5/5 checks passing using a test program instead of an AI model. This repeat does not count towards a new total. The results are reported separately and are not added to earlier figures.
