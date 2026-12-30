@@ -4,6 +4,22 @@
 
 # Wyniki i granice prób COVA
 
+## 30 grudnia 2026 · Szczegółowe zestawienie sześciu wyników
+
+1. Zaliczono **190/190** sprawdzeń. Wynik zastępuje wcześniej opublikowane **98/98** z tej samej serii. Dodatkowo zaliczono **18/18** nowych sprawdzeń i wykryto **16/16** nowych, celowo wprowadzonych błędów. Wynik 16/16 dotyczy wyłącznie nowych błędów, a nie wszystkich błędów wprowadzonych w tej serii.
+
+2. Zaliczono **66/66** sprawdzeń i wykryto **14/14** celowo wprowadzonych błędów.
+
+3. Zaliczono **206/206** sprawdzeń i wykryto **37/37** celowo wprowadzonych błędów, w tym jeden dopiero po poprawieniu testu.
+
+4. W symulacji na jednym komputerze w szczycie działało do **100** programów testowych jednocześnie. W **12** przebiegach odnotowano **0** zgubionych zadań i **0** podwójnych wykonań, poza jednym celowo wywołanym przypadkiem, w którym w każdym przebiegu doszło do jednego podwójnego wykonania. Nie używano modeli AI.
+
+5. Zaliczono **25/25** prób i wykryto **42/42** celowo wprowadzonych błędów, w tym jeden dopiero po poprawieniu testu. W dwóch wariantach nadal przechodzi **239/239** wcześniejszych testów. Wyniki 25/25 i 42/42 zastępują odpowiednio wcześniej opublikowane **23/23** i **36/36** i nie należy ich sumować z poprzednimi.
+
+6. Zaliczono **235/235** sprawdzeń i wykryto **4/4** celowo wprowadzonych błędów. Spośród tych sprawdzeń **213** to powtórzenie opublikowanych już **213/213** na nowej wersji. Nie należy liczyć ich ponownie.
+
+Wszystkie wyniki pochodzą z testów laboratoryjnych przeprowadzonych na fikcyjnych danych, z użyciem programów testowych zamiast prawdziwych modeli AI. Nic z tego nie zostało wdrożone. Wyniki nie dowodzą, że agenci AI uczą się lub pracują lepiej, ani nie pokazują, jak COVA sprawdzi się w codziennej pracy. Sześciu przedstawionych wyników nie należy ze sobą sumować.
+
 ## 30 grudnia 2026 · Wyniki sprawdzeń i wykrywania błędów
 
 - **336/336 sprawdzeń** zaliczonych.

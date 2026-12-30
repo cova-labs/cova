@@ -2,6 +2,14 @@
 
 # COVA project history
 
+## December 30, 2026 · Six laboratory test results
+
+The latest COVA prototype tests recorded 190/190, 66/66, 206/206 and 235/235 successful checks, along with 25/25 successful trials. A simulation on a single computer, with up to 100 test programs running concurrently at peak, was also run 12 times, with no lost tasks and no duplicate executions except in one deliberately induced case, which produced one duplicate execution per run.
+
+The 190/190 result replaces the previously published 98/98. The 25/25 and 42/42 results replace 23/23 and 36/36, respectively. Of the 235 successful checks, 213 repeat the previously published checks on a new version. The figures are not cumulative.
+
+All work was conducted in a laboratory using synthetic data and test programs rather than actual AI models. None of this has been deployed. These results do not establish that AI agents learn or work better, nor do they show how COVA performs in everyday use.
+
 ## December 30, 2026 · Testing milestone
 
 We completed another set of tests, passing all 336 checks and detecting all 9 deliberately introduced errors. A separate final test also passed all 5 checks. The tests used fictional data and a test program in place of an actual AI model. A separate 24-hour observation is still underway, and its outcome is not yet known. These figures should not be added to previously reported results.

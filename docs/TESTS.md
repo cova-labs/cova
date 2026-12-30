@@ -4,6 +4,22 @@
 
 [Full guide](../README.md) · [Discussion](https://github.com/cova-labs/cova/discussions)
 
+## December 30, 2026 · Detailed results from six test sets
+
+1. **190/190** checks passed, replacing the previously published **98/98** from the same series. In addition, **18/18** new checks passed and **16/16** newly introduced deliberate faults were detected. The 16/16 figure applies only to the new faults, not to all faults introduced in this series.
+
+2. **66/66** checks passed and **14/14** deliberately introduced faults were detected.
+
+3. **206/206** checks passed and **37/37** deliberately introduced faults were detected, including one detected only after the test was corrected.
+
+4. A simulation on a single computer involved up to **100** concurrent test programs at peak load. Across **12** runs, there were **0** lost tasks and **0** duplicate executions, except in one deliberately induced case, which produced one duplicate execution per run. No AI models were used.
+
+5. **25/25** trials passed and **42/42** deliberately introduced faults were detected, including one detected only after the test was corrected. All **239/239** earlier tests continue to pass in two variants. The 25/25 and 42/42 results replace the previously published **23/23** and **36/36**, respectively, and must not be added to them.
+
+6. **235/235** checks passed and **4/4** deliberately introduced faults were detected. Of these checks, **213** repeat the previously published **213/213** on a new version and must not be counted again.
+
+All results come from laboratory testing using synthetic data and test programs instead of actual AI models. None of this has been deployed. The results do not establish that AI agents learn or work better, nor do they show how COVA performs in everyday use. The six results must not be added together.
+
 ## December 30, 2026 · Completed checks and error detection
 
 - **336/336 checks** passed.
