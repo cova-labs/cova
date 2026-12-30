@@ -4,6 +4,18 @@
 
 [Full guide](../README.md) · [Discussion](https://github.com/cova-labs/cova/discussions)
 
+## December 31, 2026 · Project records and test results
+
+- Snapshot date: December 31, 2026.
+- Distinct entries: **79**, including **46** project items and **17** lessons recorded during work.
+- Project items available for reading: **46/46**.
+- Separate checks passed: **6/6**.
+- Follow-up checks after **5, 15 and 60 minutes**: no differences observed.
+
+This is a separate, later snapshot. The entry count changes as work continues. It does not replace the previously published **67/67** result for initial entries. The earlier **46/46** referred to checks, while the current **46/46** refers to project items. These results should not be added together.
+
+The results cover one project only. No token savings, improvement in AI agent performance or autonomous learning were demonstrated.
+
 ## December 31, 2026 · Demonstration results
 
 - **10/10** trials passed.

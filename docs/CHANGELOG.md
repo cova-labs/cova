@@ -2,6 +2,12 @@
 
 # COVA project history
 
+## December 31, 2026 · Use in project work
+
+The COVA prototype was used in real work on one project. In the December 31 snapshot, 79 distinct entries were recorded, including 46 project items and 17 lessons captured during the work. These numbers reflect the state at the time of the snapshot and change as work continues.
+
+All 46 project items were available for reading. Separately, all six checks passed, and follow-up checks after 5, 15 and 60 minutes showed no differences.
+
 ## December 31, 2026 · First project demonstration
 
 COVA, a project memory prototype for AI agents, was demonstrated in real project work for the first time. All 10/10 trials passed. All 67/67 entries were recorded and retrieved as originally written, 46/46 checks passed, and 25/25 deliberately introduced errors were detected. Four checks during the first hour found no issues.

@@ -4,6 +4,18 @@
 
 # Wyniki i granice prób COVA
 
+## 31 grudnia 2026 · Stan wpisów i wyniki testów
+
+- Data odczytu: 31 grudnia 2026.
+- Różne wpisy: **79**, w tym **46** pozycji projektu i **17** lekcji zapisanych podczas pracy.
+- Pozycje projektu dostępne do odczytu: **46/46**.
+- Osobno zaliczone sprawdzenia: **6/6**.
+- Kontrole po **5, 15 i 60 minutach**: nie wykazano różnic.
+
+Jest to osobny, późniejszy odczyt. Liczba wpisów zmienia się wraz z pracą. Odczyt nie zastępuje wcześniej opublikowanego wyniku **67/67**, dotyczącego wpisów początkowych. Wcześniejsze **46/46** dotyczyło sprawdzeń, natomiast obecne **46/46** dotyczy pozycji projektu. Wyników tych nie należy sumować.
+
+Wyniki dotyczą tylko jednego projektu. Nie wykazano oszczędności tokenów, poprawy pracy agentów AI ani ich samodzielnego uczenia się.
+
 ## 31 grudnia 2026 · Wyniki i zakres demonstracji
 
 - **10/10** prób zaliczonych.

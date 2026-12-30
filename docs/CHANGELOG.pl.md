@@ -4,6 +4,12 @@
 
 # Historia prac nad COVA
 
+## 31 grudnia 2026 · Użycie w pracy nad projektem
+
+Prototyp COVA był używany w rzeczywistej pracy nad jednym projektem. W odczycie z 31 grudnia odnotowano 79 różnych wpisów, w tym 46 pozycji projektu i 17 lekcji, czyli wniosków zapisanych podczas pracy. Liczby odzwierciedlają stan z chwili odczytu i zmieniają się wraz z pracą.
+
+Wszystkie 46 pozycji projektu było dostępnych do odczytu. Osobno zaliczono wszystkie sześć sprawdzeń, a kontrole po 5, 15 i 60 minutach nie wykazały różnic.
+
 ## 31 grudnia 2026 · Pierwsza demonstracja w praktyce
 
 COVA, prototyp pamięci projektu dla agentów AI, po raz pierwszy zaprezentowano podczas rzeczywistej pracy nad projektem. Zaliczone zostały wszystkie próby (10/10), poprawnie zapisano i odczytano wszystkie wpisy (67/67), zaliczono wszystkie sprawdzenia (46/46) i wykryto wszystkie celowo wprowadzone błędy (25/25). Cztery kontrole w ciągu pierwszej godziny nie wykazały problemów.
