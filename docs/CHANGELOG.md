@@ -2,6 +2,10 @@
 
 # COVA project history
 
+## December 30, 2026 · Completion of a separate test series
+
+On December 30, 2026, we completed another stage of laboratory testing. All 213 checks passed, and all 49 deliberately introduced errors were detected. The tests were conducted on a single computer using fictional data, and this version has not been deployed to a server. These results are separate from and do not replace earlier results. The matching figure of 49/49 from December 29 is purely coincidental, as it refers to a different set of tests.
+
 ## December 30, 2026 · Expanded test coverage
 
 We expanded the existing test series for COVA, with all 23 tests passing and all 36 deliberately introduced errors detected, replacing the previous results of 18/18 and 27/27 rather than adding to them. We also reran the same 239 earlier tests, and all 239 still pass. Testing took place in a laboratory using an isolated copy, fictional data and no real AI models. These results do not show how COVA will perform in everyday work with real AI models.

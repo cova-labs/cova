@@ -4,6 +4,15 @@
 
 [Full guide](../README.md) · [Discussion](https://github.com/cova-labs/cova/discussions)
 
+## December 30, 2026 · Laboratory testing figures
+
+- **213/213 checks passed.**
+- **49/49 deliberately introduced errors detected.**
+
+This is a separate test set that does not replace earlier results, and the matching figure of 49/49 from December 29 is purely coincidental.
+
+Testing was conducted in a laboratory on a single computer using fictional data, and this version has not been deployed to a server.
+
 ## December 30, 2026 · Test coverage and results
 
 - **23/23 tests passed** in the expanded test series.

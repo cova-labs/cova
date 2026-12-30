@@ -4,6 +4,15 @@
 
 # Wyniki i granice prób COVA
 
+## 30 grudnia 2026 · Testy laboratoryjne w liczbach
+
+- **213/213 sprawdzeń zakończonych pozytywnie.**
+- **49/49 celowo wprowadzonych błędów wykrytych.**
+
+Jest to odrębny zestaw testów, który nie zastępuje wcześniejszych wyników, a zbieżność z wynikiem 49/49 z 29 grudnia jest przypadkowa.
+
+Testy przeprowadzono w laboratorium na jednym komputerze, na fikcyjnych danych, a tej wersji nie wdrożono na serwerze.
+
 ## 30 grudnia 2026 · Zakres i wyniki testów
 
 - **23/23 zaliczonych prób** w rozszerzonym zestawie.
