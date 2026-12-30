@@ -4,6 +4,12 @@
 
 # Historia prac nad COVA
 
+## 30 grudnia 2026 · Sprawdzenia i obserwacja
+
+Zaliczono dwa zestawy sprawdzeń: 26/26 i 81/81. Na nowej wersji powtórzono próbę końcową, uzyskując wynik 5/5 z programem testowym zamiast modelu AI. Wynik tej powtórki nie jest dodatkowym wynikiem do zliczenia. Wszystkie wyniki podajemy osobno, bez sumowania ich ze sobą ani z wcześniejszymi.
+
+Dobowa obserwacja, którą wcześniej opisywaliśmy jako trwającą, nie będzie liczona. Rozpoczęto nową, pełną dobę obserwacji, która ma potrwać do wieczora 31 grudnia 2026. Jej wynik nie jest jeszcze znany. Wszystkie wyniki pochodzą z warunków laboratoryjnych, z wykorzystaniem fikcyjnych danych i bez modeli AI. Nie przeszły jeszcze osobnej niezależnej kontroli i nie pokazują, jak COVA sprawdzi się w codziennej pracy.
+
 ## 30 grudnia 2026 · Sześć wyników testów laboratoryjnych
 
 W kolejnych testach prototypu COVA zaliczono 190/190, 66/66, 206/206 i 235/235 sprawdzeń oraz 25/25 prób. Przeprowadzono również na jednym komputerze 12 przebiegów symulacji, w której w szczycie działało do 100 programów testowych jednocześnie. Nie zgubiono żadnego zadania ani nie wykonano żadnego podwójnie, poza jednym celowo wywołanym przypadkiem, w którym w każdym przebiegu doszło do jednego podwójnego wykonania.

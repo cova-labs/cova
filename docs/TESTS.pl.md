@@ -4,6 +4,16 @@
 
 # Wyniki i granice prób COVA
 
+## 30 grudnia 2026 · Wyniki i ich ograniczenia
+
+- Pierwszy zestaw: **26/26** sprawdzeń zaliczonych.
+- Drugi zestaw: **81/81** sprawdzeń zaliczonych.
+- Powtórzona próba końcowa na nowej wersji: **5/5** sprawdzeń zaliczonych, z programem testowym zamiast modelu AI. Wcześniej opublikowano wynik 5/5 z takiej samej próby. Tych wyników nie sumujemy.
+
+Wszystkie wyniki podajemy osobno, bez sumowania ich ze sobą ani z wcześniejszymi.
+
+Dobowa obserwacja, którą wcześniej opisywaliśmy jako trwającą, nie będzie liczona. Trwa nowa, pełna doba obserwacji, która ma zakończyć się wieczorem 31 grudnia 2026. Jej wyniku jeszcze nie znamy. Sprawdzenia przeprowadzono w warunkach laboratoryjnych, na fikcyjnych danych i bez modeli AI. Same wyniki nie przeszły jeszcze osobnej niezależnej kontroli i nie pokazują, jak COVA sprawdzi się w codziennej pracy.
+
 ## 30 grudnia 2026 · Szczegółowe zestawienie sześciu wyników
 
 1. Zaliczono **190/190** sprawdzeń. Wynik zastępuje wcześniej opublikowane **98/98** z tej samej serii. Dodatkowo zaliczono **18/18** nowych sprawdzeń i wykryto **16/16** nowych, celowo wprowadzonych błędów. Wynik 16/16 dotyczy wyłącznie nowych błędów, a nie wszystkich błędów wprowadzonych w tej serii.

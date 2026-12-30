@@ -2,6 +2,12 @@
 
 # COVA project history
 
+## December 30, 2026 · Checks and observation
+
+Two sets of checks passed: 26/26 and 81/81. The final test was repeated on the new version, with 5/5 checks passing using a test program instead of an AI model. This repeat does not count towards a new total. The results are reported separately and are not added to earlier figures.
+
+The 24-hour observation previously described as underway will not be counted. A new full 24-hour observation has begun and is expected to end on the evening of December 31, 2026. Its outcome is not yet known. All results come from a laboratory setting with fictional data and no AI models. They have not yet been independently verified and do not show how COVA will perform in everyday use.
+
 ## December 30, 2026 · Six laboratory test results
 
 The latest COVA prototype tests recorded 190/190, 66/66, 206/206 and 235/235 successful checks, along with 25/25 successful trials. A simulation on a single computer, with up to 100 test programs running concurrently at peak, was also run 12 times, with no lost tasks and no duplicate executions except in one deliberately induced case, which produced one duplicate execution per run.

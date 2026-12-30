@@ -4,6 +4,16 @@
 
 [Full guide](../README.md) · [Discussion](https://github.com/cova-labs/cova/discussions)
 
+## December 30, 2026 · Recorded results and limits
+
+- First set: **26/26** checks passed.
+- Second set: **81/81** checks passed.
+- Repeated final test on the new version: **5/5** checks passed, using a test program instead of an AI model. The same test previously returned a published result of 5/5; these figures are not added together.
+
+All results are reported separately, without combining them with each other or with earlier results.
+
+The 24-hour observation previously described as underway will not be counted. A new full 24-hour observation is underway and is expected to end on the evening of December 31, 2026. Its outcome is not yet known. The results are limited to laboratory conditions, fictional data and testing without AI models. They have not yet undergone separate independent verification and do not establish how COVA will perform in everyday use.
+
 ## December 30, 2026 · Detailed results from six test sets
 
 1. **190/190** checks passed, replacing the previously published **98/98** from the same series. In addition, **18/18** new checks passed and **16/16** newly introduced deliberate faults were detected. The 16/16 figure applies only to the new faults, not to all faults introduced in this series.
