@@ -2,6 +2,12 @@
 
 # COVA project history
 
+## December 31, 2026 · Installation completed
+
+The previously tested version of COVA was installed. All 9 installation checks passed: 3 before installation and 6 after.
+
+This updates the earlier note that the version had not yet been deployed. Evaluation by the user in everyday project work is still ahead.
+
 ## December 31, 2026 · Completion of a laboratory test set
 
 A new, separate set of laboratory tests was completed. Following the corrections made during testing, 121/121 checks passed and 61/61 deliberately introduced errors were detected. The same 239 earlier tests were also rerun and still pass (239/239). This rerun does not count as a new result.

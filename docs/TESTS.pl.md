@@ -4,6 +4,13 @@
 
 # Wyniki i granice prób COVA
 
+## 31 grudnia 2026 · Wyniki sprawdzeń instalacji
+
+- Wcześniej opublikowane wyniki laboratoryjne: **121/121** zaliczonych sprawdzeń i **61/61** wykrytych celowo wprowadzonych błędów.
+- Nowe wyniki sprawdzeń instalacji: **9/9** zaliczonych sprawdzeń (**3/3** przed instalacją i **6/6** po niej).
+
+Wyniki te nie potwierdzają, że COVA poprawia pracę agentów AI ani że sprawdzi się w codziennym użyciu. Ocena w praktyce przez użytkownika dopiero przed nami.
+
 ## 31 grudnia 2026 · Końcowe wyniki zestawu testów laboratoryjnych
 
 - **121/121** zaliczonych sprawdzeń w nowym, osobnym zestawie testów.

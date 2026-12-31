@@ -4,6 +4,12 @@
 
 # Historia prac nad COVA
 
+## 31 grudnia 2026 · Zakończenie instalacji
+
+Zainstalowano wcześniej przetestowaną wersję COVA. Zaliczone zostały wszystkie 9 sprawdzeń: 3 przed instalacją i 6 po niej.
+
+Aktualizuje to wcześniejszą informację, że wersja nie została jeszcze wdrożona. Ocena przez użytkownika w codziennej pracy nad projektem dopiero przed nami.
+
 ## 31 grudnia 2026 · Zakończenie zestawu testów laboratoryjnych
 
 Ukończono nowy, osobny zestaw testów laboratoryjnych. Po poprawkach wprowadzonych w trakcie prac zaliczono 121/121 sprawdzeń i wykryto 61/61 celowo wprowadzonych błędów. Ponownie uruchomiono również te same 239 wcześniejszych testów, które nadal przechodzą (239/239). Powtórka nie stanowi nowego wyniku.

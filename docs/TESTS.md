@@ -4,6 +4,13 @@
 
 [Full guide](../README.md) · [Discussion](https://github.com/cova-labs/cova/discussions)
 
+## December 31, 2026 · Installation check results
+
+- Previously published laboratory results: **121/121** checks passed and **61/61** deliberately introduced errors detected.
+- New installation results: **9/9** checks passed (**3/3** before installation and **6/6** after).
+
+These results do not establish whether COVA improves the work of AI agents or works well in everyday use. Practical evaluation by the user is still ahead.
+
 ## December 31, 2026 · Final results of a laboratory test set
 
 - **121/121** checks passed in a new, separate test set.
