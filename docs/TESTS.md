@@ -4,6 +4,19 @@
 
 [Full guide](../README.md) · [Discussion](https://github.com/cova-labs/cova/discussions)
 
+## December 31, 2026 · Acceptance check results for two parts of the memory system
+
+- First part of the memory system: **85/85** tests passed.
+- Deliberately introduced errors in the first part: **26/26** detected.
+- Repeat of the same tests before acceptance: **85/85** passed.
+- Second, separate part of the memory system: **246/246** checks passed.
+- First part after deployment: **4/4** checks matched the expected results, with no unexpected differences.
+- Second part after deployment: **4/4** checks matched the expected results, with no unexpected differences.
+- Checks after each deployment were performed immediately and after **5, 15 and 60 minutes**.
+- Previously installed version: earlier installation result of **9/9** checks passed, now followed by a successful first test involving a user. Evaluation over longer periods of use is still ahead.
+
+These results are limited to checks carried out in a single project. They do not establish whether COVA improves the work of AI agents or how well it performs in long-term daily use. Some practical checks for the first part are still pending.
+
 ## December 31, 2026 · Installation check results
 
 - Previously published laboratory results: **121/121** checks passed and **61/61** deliberately introduced errors detected.

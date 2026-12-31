@@ -2,6 +2,12 @@
 
 # COVA project history
 
+## December 31, 2026 · Acceptance of two parts of the memory system
+
+Two separate parts of COVA's memory system completed their acceptance checks and were deployed in the project. The first part passed 85/85 tests and detected 26/26 deliberately introduced errors. The second part passed 246/246 checks. All checks after both deployments matched the expected results, with no unexpected differences. Some practical checks for the first part are still pending.
+
+The previously installed version also passed its first test involving a user. This updates the earlier note that user evaluation was still pending, while evaluation over longer periods of use is still ahead. These results come from a single project and do not establish whether COVA improves the work of AI agents.
+
 ## December 31, 2026 · Installation completed
 
 The previously tested version of COVA was installed. All 9 installation checks passed: 3 before installation and 6 after.

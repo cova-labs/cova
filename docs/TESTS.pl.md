@@ -4,6 +4,19 @@
 
 # Wyniki i granice prób COVA
 
+## 31 grudnia 2026 · Wyniki kontroli odbiorowych dwóch części systemu pamięci
+
+- Pierwsza część systemu pamięci: **85/85** prób zaliczonych.
+- Celowo wprowadzone błędy w pierwszej części: **26/26** wykrytych.
+- Powtórzenie tych samych prób przed odbiorem: **85/85** zaliczonych.
+- Druga, osobna część systemu pamięci: **246/246** sprawdzeń zaliczonych.
+- Pierwsza część po wdrożeniu: **4/4** kontroli zgodnych z oczekiwaniami, bez nieoczekiwanych różnic.
+- Druga część po wdrożeniu: **4/4** kontroli zgodnych z oczekiwaniami, bez nieoczekiwanych różnic.
+- Kontrole po każdym wdrożeniu wykonano od razu oraz po **5, 15 i 60 minutach**.
+- Wcześniej zainstalowana wersja: wynik **9/9** zaliczonych sprawdzeń instalacji został uzupełniony o zaliczoną pierwszą próbę z udziałem użytkownika. Ocena w dłuższym użyciu jest jeszcze przed nami.
+
+Wyniki dotyczą wyłącznie kontroli przeprowadzonych w jednym projekcie. Nie dowodzą, że COVA poprawia pracę agentów AI, ani nie określają, jak sprawdzi się w dłuższym codziennym użyciu. Część praktycznych kontroli pierwszej części pozostaje jeszcze do wykonania.
+
 ## 31 grudnia 2026 · Wyniki sprawdzeń instalacji
 
 - Wcześniej opublikowane wyniki laboratoryjne: **121/121** zaliczonych sprawdzeń i **61/61** wykrytych celowo wprowadzonych błędów.

@@ -4,6 +4,12 @@
 
 # Historia prac nad COVA
 
+## 31 grudnia 2026 · Odbiór dwóch części systemu pamięci
+
+Dwie osobne części systemu pamięci COVA przeszły kontrole odbiorowe i zostały wdrożone w projekcie. Pierwsza część zaliczyła 85/85 prób i wykryła 26/26 celowo wprowadzonych błędów. Druga część zaliczyła 246/246 sprawdzeń. Wszystkie kontrole po obu wdrożeniach dały oczekiwane wyniki, bez nieoczekiwanych różnic. Część praktycznych kontroli pierwszej części pozostaje jeszcze do wykonania.
+
+Wcześniej zainstalowana wersja przeszła również pierwszą próbę z udziałem użytkownika. Aktualizuje to wcześniejszą informację, że ocena użytkownika była jeszcze przed nami, natomiast ocena w dłuższym użyciu nadal jest przed nami. Wyniki pochodzą z jednego projektu i nie dowodzą, że COVA poprawia pracę agentów AI.
+
 ## 31 grudnia 2026 · Zakończenie instalacji
 
 Zainstalowano wcześniej przetestowaną wersję COVA. Zaliczone zostały wszystkie 9 sprawdzeń: 3 przed instalacją i 6 po niej.
